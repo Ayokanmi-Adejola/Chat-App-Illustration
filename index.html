@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+  <title>Frontend Mentor | Chat App CSS Illustration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <!-- Background decorative elements -->
+    <div class="bg-gradient bg-gradient--left"></div>
+    <div class="bg-gradient bg-gradient--right"></div>
+
+    <!-- Phone mockup section -->
+    <section class="phone-section">
+      <div class="phone">
+        <div class="phone__notch"></div>
+
+        <!-- Chat header -->
+        <header class="chat-header">
+          <div class="chat-header__left">
+            <button class="back-btn" aria-label="Go back">
+              <svg width="4" height="10" xmlns="http://www.w3.org/2000/svg">
+                <path d="M1 9l3-4-3-4" stroke="#fff" stroke-width="2" fill="none" fill-rule="evenodd"/>
+              </svg>
+            </button>
+            <img src="./images/avatar.jpg" alt="Samuel Green" class="avatar">
+            <div class="contact-info">
+              <h2 class="contact-name">Samuel Green</h2>
+              <p class="contact-status">Available to Walk</p>
+            </div>
+          </div>
+          <button class="menu-btn" aria-label="Menu">
+            <svg width="16" height="4" xmlns="http://www.w3.org/2000/svg">
+              <g fill="#fff" fill-rule="evenodd">
+                <circle cx="2" cy="2" r="2"/>
+                <circle cx="8" cy="2" r="2"/>
+                <circle cx="14" cy="2" r="2"/>
+              </g>
+            </svg>
+          </button>
+        </header>
+
+        <!-- Chat messages -->
+        <div class="chat-messages">
+          <div class="message message--received">
+            <p>That sounds great. I'd be happy with that.</p>
+          </div>
+
+          <div class="message message--received">
+            <p>Could you send over some pictures of your dog, please?</p>
+          </div>
+
+          <div class="message message--sent">
+            <div class="dog-images">
+              <img src="./images/dog-image-1.jpg" alt="Dog photo 1">
+              <img src="./images/dog-image-2.jpg" alt="Dog photo 2">
+              <img src="./images/dog-image-3.jpg" alt="Dog photo 3">
+            </div>
+          </div>
+
+          <div class="message message--sent">
+            <p>Here are a few pictures. She's a happy girl!</p>
+          </div>
+
+          <div class="message message--sent">
+            <p>Can you make it?</p>
+          </div>
+
+          <div class="message message--received">
+            <p>She looks so happy! The time we discussed works. How long shall I take her out for?</p>
+          </div>
+
+          <div class="message message--received message--pricing">
+            <div class="pricing-option">
+              <div class="radio-btn"></div>
+              <span class="pricing-text">30 minute walk</span>
+              <span class="pricing-amount">$29</span>
+            </div>
+          </div>
+
+          <div class="message message--received message--pricing">
+            <div class="pricing-option">
+              <div class="radio-btn"></div>
+              <span class="pricing-text">1 hour walk</span>
+              <span class="pricing-amount">$49</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Message input -->
+        <div class="message-input">
+          <input type="text" placeholder="Type a message…" aria-label="Type a message">
+          <button class="send-btn" aria-label="Send message">
+            <svg width="12" height="12" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2 21l21-9L2 3v7l15 2-15 2v7z" fill="#fff"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Content section -->
+    <section class="content-section">
+      <h1 class="main-heading">Simple booking</h1>
+      <p class="main-description">
+        Stay in touch with our dog walkers through the chat interface. This makes it easy to
+        discuss arrangements and make bookings. Once the walk has been completed you can rate
+        your walker and book again all through the chat.
+      </p>
+    </section>
+  </main>
+
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>.
+    Coded by <a href="#">Ayokanmi Adejola</a>.
+  </footer>
+</body>
+</html>
